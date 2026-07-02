@@ -1,0 +1,25 @@
+<div class="dashboard-wrapper">
+  <nav class="sidebar">
+    <h3>Fleet System</h3>
+    <ul>
+        <li routerLink="/tech-portal/techhome">Dashboard</li>
+      <li routerLink="/tech-portal/show-scheduleservice">Scheduled Service</li>
+      <li routerLink="/tech-portal/show-servicecompleted">Service Completed</li>
+      <!-- <li routerLink="/tech-portal/show-profile">Profile</li> -->
+    </ul>
+  </nav>
+
+  <div class="main-content">
+    <header class="top-navbar">
+      <h4>Fleet Maintenance System</h4>
+      <div class="user-info">
+        <span>Fleet Technician</span>
+        <button class="logout-btn" (click)="onlogout()">Logout</button>
+      </div>
+    </header>
+    
+    <div class="content-area">
+      <router-outlet></router-outlet>
+    </div>
+  </div>
+</div>

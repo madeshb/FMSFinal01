@@ -1,0 +1,47 @@
+<div class="container">
+  <div class="header-section">
+    <h1>upcoming Services</h1>
+    <span class="service-count">
+      Total: {{ DueServiceData.length }}
+    </span>
+  </div>
+
+  <div class="table-container">
+    <table>
+      <tr>
+        <th>Service ID</th>
+        <th>Reg ID</th>
+        <th>Type</th>
+        <th>Model</th>
+        <th>Service Name</th> 
+        <th>Description</th>
+        <th>Kilometer</th>
+  
+        <th>Status</th>
+        
+      </tr>
+
+      @for (dueservice of DueServiceData; track dueservice.serviceId)
+      {
+      <tr>
+        <td>{{dueservice.serviceId}}</td>
+        <td>{{dueservice.regId}}</td>
+        <td>{{dueservice.type}}</td>
+        <td>{{dueservice.model}}</td>
+        <td>{{dueservice.nameOfService}}</td>
+        <td>{{dueservice.description}}</td>
+        <td>{{dueservice.kilometer}}</td>
+  
+
+        <td>
+          <span class="status">
+            {{dueservice.status}}
+          </span>
+        </td>
+
+        
+      </tr>
+      }
+    </table>
+  </div>
+</div>

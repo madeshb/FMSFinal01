@@ -1,0 +1,135 @@
+.container {
+  padding: 30px;
+  display: flex;
+  justify-content: center;
+  background: #f4f7fc;
+  min-height: calc(100vh - 140px);
+  font-family: "Segoe UI", sans-serif;
+}
+
+.service-card {
+  width: 100%;
+  max-width: 1000px;
+  background: #fff;
+  border-radius: 20px;
+  padding: 35px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.card-header h1 {
+  margin: 0;
+  font-size: 2rem;
+  color: #1e293b;
+}
+
+.status-badge {
+  background: #fee2e2;
+  color: #dc2626;
+  padding: 8px 20px;
+  border-radius: 20px;
+  font-weight: 600;
+}
+
+.details-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.detail-item {
+  background: #f8fafc;
+  padding: 18px;
+  border-radius: 12px;
+  border-left: 4px solid #2563eb;
+  transition: all 0.3s ease;
+}
+
+.detail-item:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.1);
+}
+
+.detail-item label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: #64748b;
+  margin-bottom: 8px;
+}
+
+.detail-item span {
+  font-size: 18px;
+  color: #1e293b;
+}
+
+.full-width {
+  grid-column: 1 / -1;
+}
+
+.action-buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.back-btn,
+.assign-btn {
+  border: none;
+  padding: 12px 25px;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.back-btn {
+  background: #64748b;
+  color: white;
+}
+
+.back-btn:hover {
+  background: #475569;
+}
+
+.assign-btn {
+  background: #2563eb;
+  color: white;
+}
+
+.assign-btn:hover {
+  background: #1d4ed8;
+}
+
+@media (max-width: 768px) {
+  .container {
+    margin-top: 120px;
+    padding: 15px;
+  }
+
+  .card-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .action-buttons {
+    flex-direction: column;
+  }
+
+  .back-btn,
+  .assign-btn {
+    width: 100%;
+  }
+
+  .details-grid {
+    grid-template-columns: 1fr;
+  }
+}

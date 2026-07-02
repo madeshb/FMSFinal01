@@ -1,0 +1,32 @@
+<div class="container">
+  <div class="form-card">
+    <h1>Add Odometer Reading</h1>
+
+    <div class="form-group">
+      <label>Vehicle Registration ID</label>
+      <input type="text" [(ngModel)]="reading.regId" #regId="ngModel" 
+             placeholder="Enter Registration ID" required>
+      @if (regId.invalid && regId.touched) {
+        <small class="error-msg">Registration ID is required.</small>
+      }
+    </div>
+
+    <div class="form-group">
+      <label>Current Kilometer Reading</label>
+      <input type="number" [(ngModel)]="reading.current_Kilometer" #km="ngModel" 
+             placeholder="Enter Current Kilometer" required min="0">
+      @if (km.invalid && km.touched) {
+        <small class="error-msg">
+          @if (km.errors?.['required']) { Kilometer reading is required. }
+          @else { Reading must be a positive number. }
+        </small>
+      }
+    </div>
+
+    <div class="button-section">
+      <button class="submit-btn" [disabled]="regId.invalid || km.invalid" (click)="insert()">
+        Add Reading
+      </button>
+    </div>
+  </div>
+</div>

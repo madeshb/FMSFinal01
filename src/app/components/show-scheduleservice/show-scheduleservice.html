@@ -1,0 +1,48 @@
+<h3>My Service Assignments</h3>
+
+@if (serviceAssignments.length > 0) {
+<table>
+    <thead>
+        <tr>
+            <th>Assignment ID</th>
+            <th>Service ID</th>
+            <th>Technician ID</th>
+            <th>Reg ID</th>
+            <th>Service Name</th>
+            <th>Description</th>
+            <th>Schedule Date</th>
+            <th>Kilometer</th>
+            <th>Status</th>
+            <th>Actions</th> </tr>
+    </thead>
+    <tbody>
+        @for (s of serviceAssignments; track s.assignmentId) {
+        <tr>
+            <td>{{s.assignmentId}}</td>
+            <td>{{s.serviceId}}</td>
+            <td>{{s.technicianId}}</td>
+            <td>{{s.regId}}</td>
+            <td>{{s.nameOfService}}</td>
+            <td>{{s.description}}</td>
+            <td>{{s.scheduleDate | date:'yyyy-MM-dd'}}</td>
+            <td>{{s.kilometer}}</td>
+            <td><strong>{{s.status}}</strong></td>
+            <!-- <td>
+                <button class="btn-action btn-start" (click)="updatestatus(s.serviceId)">Start</button>
+                <button class="btn-action btn-complete" (click)="cp(s)">Complete</button>
+            </td> -->
+            <td>
+  @if (s.status === 'Assigned') {
+    <button class="btn-action btn-start" (click)="updatestatus(s.serviceId)">Start</button>
+  } 
+  @if (s.status === 'In-Progress') {
+    <button class="btn-action btn-complete" (click)="cp(s)">Complete</button>
+  }
+</td>
+        </tr>
+        } 
+    </tbody>
+</table>
+} @else {
+    <p style="text-align: center; color: #7f8c8d; margin-top: 50px;">No assignments found or loading data...</p>
+}

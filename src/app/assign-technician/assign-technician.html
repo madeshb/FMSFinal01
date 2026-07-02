@@ -1,0 +1,51 @@
+<div class="container">
+
+  <div class="page-header">
+    <h1>Assign Technician</h1>
+    <span class="count-badge">
+      {{ techniciansData.length }} Technicians
+    </span>
+  </div>
+
+  <div class="table-card">
+    <table>
+      <thead>
+        <tr>
+          <th>Technician ID</th>
+          <th>Technician Name</th>
+          <th>Skill</th>
+          <th>Assign</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        @for (technician of techniciansData; track technician.technicianId)
+        {
+        <tr>
+          <td>{{technician.technicianId}}</td>
+          <td>{{technician.technicianName}}</td>
+          <td>
+            <span class="skill-badge">
+              {{technician.technicianSkill}}
+            </span>
+          </td>
+          <td>
+            <button
+              class="assign-btn"
+              (click)="assignShedule(technician.technicianId)">
+              Assign
+            </button>
+          </td>
+        </tr>
+        }
+      </tbody>
+    </table>
+  </div>
+
+  <div class="action-footer">
+    <button class="back-btn" (click)="backToassign()">
+      Back
+    </button>
+  </div>
+
+</div>

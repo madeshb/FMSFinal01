@@ -1,0 +1,84 @@
+
+<div class="container">
+
+  <div class="form-card">
+    <h1>Add Vehicle</h1>
+
+    <div class="form-grid">
+
+      <div class="form-group">
+        <label>Registration ID</label>
+        <input type="text" [(ngModel)]="v.regId" placeholder="TN-20-AA-1000">
+      </div>
+
+      <div class="form-group">
+        <label>Vehicle Type</label>
+        <input type="text" [(ngModel)]="v.vType">
+      </div>
+
+      <div class="form-group">
+        <label>Make</label>
+        <input type="text" [(ngModel)]="v.make">
+      </div>
+
+      <div class="form-group">
+        <label>Model</label>
+        <input type="text" [(ngModel)]="v.model">
+      </div>
+
+      <div class="form-group">
+        <label>Manufacture Year</label>
+        <input type="text" [(ngModel)]="v.manufactureYear">
+      </div>
+
+      <div class="form-group">
+        <label>Chassis Number</label>
+        <input type="text" [(ngModel)]="v.chasisNumber">
+      </div>
+
+      <div class="form-group">
+        <label>Kilometers</label>
+        <input type="text" [(ngModel)]="v.kilo">
+      </div>
+
+      <div class="form-group">
+        <label>Permit End Date</label>
+        <input type="date" [(ngModel)]="v.permitEndDate">
+      </div>
+
+      <div class="form-group">
+        <label>Pollution Check Date</label>
+        <input type="date" [(ngModel)]="v.pollutionCheckDate">
+      </div>
+
+      <div class="form-group">
+        <label>Insurance End Date</label>
+        <input type="date" [(ngModel)]="v.insuranceEndDate">
+      </div>
+
+      <div class="form-group">
+        <label>FC Renewal</label>
+        <input type="date" [(ngModel)]="v.fcRenewal">
+      </div>
+
+      <div class="form-group">
+        <label>Last Service Date</label>
+        <input type="date" [(ngModel)]="v.lastServiceDate">
+      </div>
+
+       
+
+    </div>
+
+    <div class="button-section">
+      <button class="submit-btn" (click)="addVehicle()">
+        Save
+      </button>
+      
+      <button class="cancel-btn" (click)="back()">Back</button>
+    </div>
+
+    
+  </div>
+
+</div>

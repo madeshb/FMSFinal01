@@ -1,0 +1,22 @@
+/* header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #b6ef84;
+    color: white;
+    padding: 10px 20px;
+} */
+ header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #68c8eb;
+  color: white;
+  padding: 10px 20px;
+  height: 80px;
+}
+ul li{
+    display: inline;
+    margin: 0 10px;
+    cursor: pointer;
+}

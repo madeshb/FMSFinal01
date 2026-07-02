@@ -1,0 +1,59 @@
+<header>
+    <div>
+        <div class="p-3">
+            <button class="btn btn-outline-dark" type="button" (click)="toggleMenu()">
+                <i class="bi bi-list fs-3"></i>
+            </button>
+        </div>
+        
+        <div class="offcanvas offcanvas-start" [class.show]="isMenuOpen" tabindex="-1" [style.visibility]="isMenuOpen ? 'visible' : 'hidden'">
+            <div class="offcanvas-header">
+                <h5 class="offcanvas-title">Fleet Management</h5>
+                <button type="button" class="btn-close" (click)="toggleMenu()"></button>
+            </div>
+            <div class="offcanvas-body">
+                <ul class="nav flex-column">
+
+                        <li class="nav-item"><a class="nav-link" (click)="toggleMenu()" routerLink="/manager-portal/addVehicle">Add Vehicle</a></li>
+                        <li class="nav-item"><a class="nav-link" (click)="toggleMenu()" routerLink="/manager-portal/showVehicle">View Vehicles</a></li>
+                        <li class="nav-item"><a class="nav-link" (click)="toggleMenu()" routerLink="/manager-portal/showSchedules">View Schedules</a></li>
+                        <!-- <li class="nav-item"><a class="nav-link" (click)="toggleMenu()" routerLink="/manager-portal/addTechnician">Add Technician</a></li> -->
+                        <li class="nav-item"><a class="nav-link" (click)="toggleMenu()" routerLink="/manager-portal/showTechnicians">View Technicians</a></li>
+                        <li class="nav-item"><a class="nav-link" (click)="toggleMenu()" routerLink="/manager-portal/addOdometer">Add Odometer</a></li>
+                        <li class="nav-item"><a class="nav-link" (click)="toggleMenu()" routerLink="/manager-portal/dashboard">Dashboard</a></li>
+                        <li class="nav-item"><a class="nav-link" (click)="toggleMenu()" routerLink="/manager-portal/showAssignedService">Assigned Service</a></li>
+                        <li class="nav-item"><a class="nav-link" (click)="toggleMenu()" routerLink="/manager-portal/showDueSchedules">Due Service</a></li>
+                        <li class="nav-item"><a class="nav-link" (click)="toggleMenu()" routerLink="/manager-portal/showIn-progressService">In-progress Service</a></li>
+                        <li class="nav-item"><a class="nav-link" (click)="toggleMenu()" routerLink="/manager-portal/Show-UpcomingService">Upcoming Service</a></li>
+                        <li class="nav-item"><a class="nav-link" (click)="toggleMenu()" routerLink="/manager-portal/show-CompletedService">Completed Service</a></li>
+                    
+                </ul>
+                
+            </div>  
+        </div>
+        
+        @if (isMenuOpen) {
+            <div class="offcanvas-backdrop fade show" (click)="toggleMenu()"></div>
+        }
+        
+   </div>       
+   <h3>Fleet Management</h3>
+
+   <ul>
+        <!-- <li><a routerLink="#" (click)="onlogout()">Logout</a></li> -->
+         <li>
+  <button type="button" class="btn-logout" (click)="onlogout()">
+    Logout
+  </button>
+</li>
+        
+   </ul>
+
+   
+</header>
+<div class="main-content-area">
+    <router-outlet></router-outlet>
+</div>
+
+
+        

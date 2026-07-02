@@ -1,0 +1,41 @@
+<div class="container">
+  <div class="form-card">
+
+    <h1>Add Technician</h1>
+
+    <div class="form-group">
+      <label>Technician ID</label>
+      <input
+        type="text"
+        [(ngModel)]="t.technicianId"
+        placeholder="Enter Technician ID"
+      >
+    </div>
+
+    <div class="form-group">
+      <label>Technician Name</label>
+      <input
+        type="text"
+        [(ngModel)]="t.technicianName"
+        placeholder="Enter Technician Name"
+      >
+    </div>
+
+    <div class="form-group">
+      <label>Technician Skill</label>
+      <input
+        type="text"
+        [(ngModel)]="t.technicianSkill"
+        placeholder="Enter Technician Skill"
+      >
+    </div>
+
+    <div class="button-section">
+      <button class="submit-btn" (click)="addTechnician()">
+        save
+      </button>
+      <button class="cancel-btn" (click)="gotoDashBoard()">cancel</button>
+    </div>
+
+  </div>
+</div>

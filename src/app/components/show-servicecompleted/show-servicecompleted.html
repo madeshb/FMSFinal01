@@ -1,0 +1,33 @@
+<div class="table-container">
+  <h3>Completed Services History</h3>
+  
+  <table>
+    <thead>
+      <tr>
+        <th>History ID</th>
+        <th>Reg ID</th>
+        <th>Service ID</th>
+        <th>Service Type</th>
+        <th>Labour Cost</th>
+        <th>Parts Cost</th>
+        <th>Total</th>
+        <th>Completed Date</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let item of servicehistories">
+        <td>{{ item.historyId }}</td>
+        <td>{{ item.regId }}</td>
+        <td>{{ item.serviceId }}</td>
+        <td>{{ item.serviceType }}</td>
+        <td>{{ item.totalLabourCost | currency:'INR' }}</td>
+        <td>{{ item.totalPartsCost | currency:'INR' }}</td>
+        <td>{{ item.totalCost | currency:'INR' }}</td>
+        <td>{{ item.completedDate | date:'mediumDate' }}</td>
+      </tr>
+      <tr *ngIf="servicehistories.length === 0">
+        <td colspan="8" style="text-align: center;">No records available.</td>
+      </tr>
+    </tbody>
+  </table>
+</div>

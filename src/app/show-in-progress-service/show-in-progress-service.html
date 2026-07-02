@@ -1,0 +1,48 @@
+<div class="container">
+  <div class="header-section">
+    <h1>In-Progress Services</h1>
+    <span class="service-count">
+      Total: {{ inprogressServiceData.length }}
+    </span>
+  </div>
+
+  <div class="table-container">
+    <table>
+      <tr>
+        <th>Service ID</th>
+        <th>Reg ID</th>
+        <th>Type</th>
+        <th>Model</th>
+        <th>Service Name</th> 
+        <th>Description</th>
+        <th>Kilometer</th>
+  
+        <th>Status</th>
+        
+      </tr>
+
+      @for (inprogressservice of inprogressServiceData; track inprogressservice.serviceId)
+      {
+      <tr>
+        <td>{{inprogressservice.serviceId}}</td>
+        <td>{{inprogressservice.regId}}</td>
+        <td>{{inprogressservice.type}}</td>
+        <td>{{inprogressservice.model}}</td> 
+        <td>{{inprogressservice.nameOfService}}</td>
+        <td>{{inprogressservice.description}}</td>
+        <td>{{inprogressservice.kilometer}}</td>
+  
+
+        <td>
+          <span class="status">
+            {{inprogressservice.status}}
+          </span>
+        </td>
+
+        
+      </tr>
+      }
+    </table>
+  </div>
+</div>
+

@@ -1,0 +1,533 @@
+/* Reset and Full Screen Setup */
+
+html, body {
+
+  margin: 0;
+
+  padding: 0;
+
+  height: 100%;
+
+  width: 100%;
+
+  /* A vibrant gradient background */
+
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  font-family: 'Segoe UI', sans-serif;
+
+}
+
+
+
+
+
+/* Force the browser to fill the screen */
+
+html, body {
+
+  height: 100%;
+
+  width: 100%;
+
+  margin: 0;
+
+  padding: 0;
+
+}
+
+
+
+/* Force Angular's root tag to fill the screen */
+
+app-root {
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  min-height: 100vh;
+
+  /* Add your colorful background here */
+
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+
+}
+
+
+
+/* The colorful, glassmorphism login card */
+
+.login-container {
+
+  background: rgba(255, 255, 255, 0.95);
+
+  padding: 40px;
+
+  border-radius: 20px;
+
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+
+  width: 350px;
+
+  backdrop-filter: blur(10px);
+
+  border: 1px solid rgba(255, 255, 255, 0.3);
+
+}
+
+
+
+.login-container h2 {
+
+  color: #4a4a4a;
+
+  text-align: center;
+
+  margin-bottom: 25px;
+
+  font-size: 1.5rem;
+
+}
+
+
+
+.form-group { margin-bottom: 20px; }
+
+
+
+.form-group label { display: block; margin-bottom: 5px; color: #555; font-weight: bold; }
+
+
+
+.form-group input {
+
+  width: 100%;
+
+  padding: 12px;
+
+  border: 2px solid #ddd;
+
+  border-radius: 10px;
+
+  box-sizing: border-box;
+
+  transition: 0.3s;
+
+}
+
+
+
+.form-group input:focus {
+
+  border-color: #764ba2;
+
+  outline: none;
+
+  box-shadow: 0 0 8px rgba(118, 75, 162, 0.3);
+
+}
+
+
+
+button {
+
+  width: 100%;
+
+  padding: 12px;
+
+  background: linear-gradient(to right, #667eea, #764ba2);
+
+  color: white;
+
+  border: none;
+
+  border-radius: 10px;
+
+  font-size: 1.1rem;
+
+  font-weight: bold;
+
+  cursor: pointer;
+
+  transition: transform 0.2s;
+
+}
+
+
+
+button:hover {
+
+  transform: scale(1.02);
+
+  filter: brightness(1.1);
+
+}
+
+
+
+/* //New CSS// */
+
+
+
+/* Full screen centering */
+
+.login-wrapper {
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  height: 100vh;
+
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+
+}
+
+
+
+.login-container {
+
+  background: white;
+
+  padding: 40px;
+
+  border-radius: 15px;
+
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+
+  width: 100%;
+
+  max-width: 380px;
+
+}
+
+
+
+h2 {
+
+  text-align: center;
+
+  color: #2c3e50;
+
+  margin-bottom: 30px;
+
+  font-weight: 700;
+
+}
+
+
+
+.form-group {
+
+  margin-bottom: 20px;
+
+}
+
+
+
+label {
+
+  display: block;
+
+  margin-bottom: 8px;
+
+  font-size: 0.9rem;
+
+  color: #636e72;
+
+}
+
+
+
+input {
+
+  width: 100%;
+
+  padding: 12px;
+
+  border: 2px solid #dfe6e9;
+
+  border-radius: 8px;
+
+  box-sizing: border-box;
+
+  transition: border-color 0.3s;
+
+}
+
+
+
+input:focus {
+
+  border-color: #3498db;
+
+  outline: none;
+
+}
+
+
+
+button {
+
+  width: 100%;
+
+  padding: 12px;
+
+  background-color: #3498db;
+
+  color: white;
+
+  border: none;
+
+  border-radius: 8px;
+
+  font-size: 1rem;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: background 0.3s;
+
+}
+
+
+
+button:hover {
+
+  background-color: #2980b9;
+
+}
+
+
+
+.error-box {
+
+  background-color: #ffeaa7;
+
+  color: #d63031;
+
+  padding: 12px;
+
+  border-radius: 8px;
+
+  margin-bottom: 20px;
+
+  text-align: center;
+
+  font-size: 0.9rem;
+
+  border: 1px solid #fab1a0;
+
+}
+
+
+
+
+
+
+
+/* Full-screen container with background */
+
+.login-wrapper {
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  height: 100vh;
+
+  /* Replace with your fleet maintenance image URL */
+
+  background: url('https://images.unsplash.com/photo-1580664823660-31057e1c142c?q=80&w=2070') no-repeat center center fixed;
+
+  background-size: cover;
+
+}
+
+
+
+/* Glassmorphism card effect */
+
+.login-container {
+
+  background: rgba(255, 255, 255, 0.7); /* Semi-transparent white */
+
+  backdrop-filter: blur(15px); /* This creates the blur effect */
+
+  -webkit-backdrop-filter: blur(15px); /* Safari support */
+
+  padding: 40px;
+
+  border-radius: 20px;
+
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+
+  border: 1px solid rgba(255, 255, 255, 0.2);
+
+  width: 100%;
+
+  max-width: 380px;
+
+}
+
+
+
+h2 {
+
+  text-align: center;
+
+  color: #2d3436;
+
+  margin-bottom: 25px;
+
+  font-weight: 700;
+
+  text-transform: uppercase;
+
+  letter-spacing: 1px;
+
+}
+
+
+
+.form-group {
+
+  margin-bottom: 20px;
+
+}
+
+
+
+label {
+
+  display: block;
+
+  margin-bottom: 8px;
+
+  font-weight: 600;
+
+  color: #2d3436;
+
+}
+
+
+
+input {
+
+  width: 100%;
+
+  padding: 14px;
+
+  border: none;
+
+  border-radius: 10px;
+
+  background: rgba(255, 255, 255, 0.8);
+
+  box-sizing: border-box;
+
+  font-size: 1rem;
+
+}
+
+
+
+input:focus {
+
+  outline: 2px solid #0984e3;
+
+}
+
+
+
+button {
+
+  width: 100%;
+
+  padding: 14px;
+
+  background-color: #0984e3;
+
+  color: white;
+
+  border: none;
+
+  border-radius: 10px;
+
+  font-size: 1.1rem;
+
+  font-weight: bold;
+
+  cursor: pointer;
+
+  transition: transform 0.2s, background 0.3s;
+
+}
+
+
+
+button:hover {
+
+  background-color: #74b9ff;
+
+  transform: translateY(-2px);
+
+}
+
+
+
+.error-box {
+
+  background: rgba(214, 48, 49, 0.9);
+
+  color: white;
+
+  padding: 10px;
+
+  border-radius: 8px;
+
+  margin-bottom: 15px;
+
+  text-align: center;
+
+  font-weight: bold;
+
+} 
+/* Ensure the wrapper covers the full viewport */
+.login-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  width: 100vw;
+  
+  /* Reduced the opacity from 0.4 to 0.1 for a much brighter look */
+  background: linear-gradient(rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.1)), 
+              url('https://www.autotrainingcentre.com/wp-content/uploads/2024/07/dispatch-courses-1-1200x900.jpg') no-repeat center center fixed;
+  background-size: cover;
+}
+
+.login-container {
+  /* Slightly more transparent card to blend with the brighter background */
+  background: rgba(255, 255, 255, 0.9);
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  width: 100%;
+  max-width: 400px;
+}
+

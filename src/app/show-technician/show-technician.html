@@ -1,0 +1,54 @@
+<!-- <table>
+    <tr>
+        <th>Technician ID</th>
+        <th>Technician Name</th>
+        <th>Technician Skill</th>
+    </tr>
+
+    @for (technician of techniciansData; track technician.technicianId ) {    
+
+    <tr >
+        <td>{{technician.technicianId}}</td>
+        <td>{{technician.technicianName}}</td>
+        <td>{{technician.technicianSkill}}</td>
+    </tr>
+}
+</table> -->
+<div class="container">
+
+  <div class="page-header">
+    <h1>Technicians</h1>
+    <span class="count-badge">
+      Total Technicians: {{ techniciansData.length }}
+    </span>
+  </div>
+
+  <div class="table-card">
+    <table>
+      <thead>
+        <tr>
+          <th>Technician ID</th>
+          <th>Technician Name</th>
+          <th>Skill</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        @for (technician of techniciansData; track technician.technicianId) {
+
+        <tr>
+          <td>{{ technician.technicianId }}</td>
+          <td>{{ technician.technicianName }}</td>
+          <td>
+            <span class="skill-badge">
+              {{ technician.technicianSkill }}
+            </span>
+          </td>
+        </tr>
+
+        }
+      </tbody>
+    </table>
+  </div>
+
+</div>

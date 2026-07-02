@@ -1,0 +1,42 @@
+<div class="container">
+  <div class="header-section">
+    <h1>Vehicle History of {{vehicleid}}</h1>
+    <span class="service-count">
+      Total: {{ Gpvservice.length }}
+    </span>
+  </div>
+ 
+  <div class="table-container">
+    <table>
+      <tr>
+        <th>Reg ID</th>
+        <th>Service Id</th>
+        <th>Technician Id</th>
+        <th>History ID</th>
+        <th>Service Type</th>
+        <th>Total Cost</th>
+        <th>Completed Date</th>
+     
+       
+      </tr>
+ 
+      @for (g of Gpvservice; track g.historyId)
+      {
+      <tr>
+        <td>{{g.regId}}</td>
+        <td>{{g.serviceId}}</td>
+        <td>{{g.technicianId}}</td>
+        <td>{{g.historyId}}</td>
+        <td>{{g.serviceType}}</td>
+        <td>{{g.totalCost}}</td>
+        <td>{{g.completedDate| date}}</td>
+       
+ 
+       
+ 
+       
+      </tr>
+      }
+    </table>
+  </div>
+</div>

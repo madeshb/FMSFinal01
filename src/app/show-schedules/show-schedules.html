@@ -1,0 +1,83 @@
+<!-- <table>
+    <tr>
+        <th>serviceId</th>
+        <th>regId</th>
+        <th>type</th>
+        <th>model</th>
+        <th>nameOfService</th>
+        <th>description</th>
+        <th>kilometer</th>
+        <th>lastServiceDate</th>
+        <th>scheduleDate</th>
+        <th>Status</th>
+    </tr>
+ 
+ @for(schedule of schedulesData; track schedule.serviceId ) {    
+
+    <tr >
+        <td>{{schedule.serviceId}}</td>
+        <td>{{schedule.regId}}</td>
+        <td>{{schedule.type}}</td>
+        <td>{{schedule.model}}</td>
+        <td>{{schedule.nameOfService}}</td>
+        <td>{{schedule.description}}</td>
+        <td>{{schedule.kilometer}}</td>
+        <td>{{schedule.lastServiceDate}}</td>
+        <td>{{schedule.scheduleDate}}</td>
+        <td>{{schedule.status}}</td>
+    </tr>
+}
+</table> -->
+<div class="container">
+
+  <div class="page-header">
+    <h1>Service Schedules</h1>
+    <span class="count-badge">
+      Total Schedules: {{ schedulesData.length }}
+    </span>
+  </div>
+
+  <div class="table-card">
+    <table>
+      <thead>
+        <tr>
+          <th>Service ID</th>
+          <th>Reg ID</th>
+          <th>Vehicle Type</th>
+          <th>Model</th>
+          <th>Service Name</th>
+          <th>Description</th>
+          <th>Kilometer</th>
+         
+          <th>Status</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        @for (schedule of schedulesData; track schedule.serviceId) {
+        <tr>
+          <td>{{schedule.serviceId}}</td>
+          <td>{{schedule.regId}}</td>
+          <td>{{schedule.type}}</td>
+          <td>{{schedule.model}}</td>
+          <td>{{schedule.nameOfService}}</td>
+          <td>{{schedule.description}}</td>
+          <td>{{schedule.kilometer}}</td>
+         
+
+          <td>
+            <span
+              class="status-badge"
+              [class.due]="schedule.status === 'Due'"
+              [class.completed]="schedule.status === 'Completed'"
+            >
+              {{schedule.status}}
+            </span>
+          </td>
+        </tr>
+        }
+      </tbody>
+    </table>
+  </div>
+
+</div>

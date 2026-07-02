@@ -1,0 +1,29 @@
+<h3>Vehicles Registered</h3>
+<table border="1">
+    <tr>
+        <th>HistoryId</th>
+        <th>RegId</th>
+        <th>ServiceId</th>
+        <th>TechnicianId</th>
+        <th>ServiceType</th>
+        <th>TotalLaborCost</th>
+        <th>TotalPartsCost</th>
+        <th>TotalCost</th>
+        <th>CompletedDate</th>
+        
+    </tr>
+    @for (s of histories; track s.regId) {
+    <tr>
+        <td>{{s.historyId}}</td>
+        <td>{{s.regId}}</td>
+        <td>{{s.serviceId}}</td>
+        <td>{{s.technicianId}}</td>
+        <td>{{s.serviceType}}</td>
+        <td>{{s.totalLabourCost}}</td>
+        <td>{{s.totalPartsCost}}</td>
+        <td>{{s.totalCost}}</td>
+        <td>{{s.completedDate | date:'yyyy-MM-dd'}}</td>
+     
+    </tr>
+    }
+</table> 

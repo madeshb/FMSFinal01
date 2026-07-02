@@ -1,0 +1,68 @@
+
+<div class="container">
+  <div class="service-card">
+
+    <div class="card-header">
+      <h1>Assign Technician</h1>
+      <span class="status-badge">{{ s.status }}</span>
+    </div>
+
+    <div class="details-grid">
+      <div class="detail-item">
+        <label>Service ID</label>
+        <span>{{ s.serviceId }}</span>
+      </div>
+
+      <div class="detail-item">
+        <label>Registration ID</label>
+        <span>{{ s.regId }}</span>
+      </div>
+
+      <div class="detail-item">
+        <label>Vehicle Type</label>
+        <span>{{ s.type }}</span>
+      </div>
+
+      <div class="detail-item">
+        <label>Vehicle Model</label>
+        <span>{{ s.model }}</span>
+      </div>
+
+      <div class="detail-item">
+        <label>Service Name</label>
+        <span>{{ s.nameOfService }}</span>
+      </div>
+
+      <div class="detail-item">
+        <label>Kilometer</label>
+        <span>{{ s.kilometer }}</span>
+      </div>
+
+      <div class="detail-item full-width">
+        <label>Description</label>
+        <span>{{ s.description }}</span>
+      </div>
+
+      <div class="detail-item">
+        <label>Last Service Date</label>
+        <span>{{ s.lastServiceDate }}</span>
+      </div>
+
+      <div class="detail-item">
+        <label>Schedule Date</label>
+        <span>{{ s.scheduleDate }}</span>
+      </div>
+    </div>
+
+    <div class="action-buttons">
+      <button class="back-btn" (click)="backToDue()">
+        Back
+      </button>
+
+      <button class="assign-btn" (click)="tech()">
+        Assign Technician
+      </button>
+    </div>
+
+  </div>
+</div>

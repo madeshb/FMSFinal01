@@ -1,0 +1,49 @@
+<!-- //New Version// -->
+
+<div class="form-container">
+  <h3>Complete Service: {{ assignmentId }}</h3>
+
+  <div class="form-group">
+    <label>Service Type</label>
+    <input type="text" [(ngModel)]="costs.serviceType" #sType="ngModel" required>
+    @if (sType.invalid && sType.touched) {
+      <small class="error-msg">Service Type is required.</small>
+    }
+  </div>
+
+  <div class="form-group">
+    <label>Labor Cost</label>
+    <input type="number" [(ngModel)]="costs.totalLabourCost" #labour="ngModel" 
+           (input)="calculateTotal()" required min="1">
+    
+    @if (labour.invalid && labour.touched) {
+      <small class="error-msg">
+        @if (labour.errors?.['required']) { Labor cost is required. }
+        @else { Labor cost must be at least 100Rs. }
+      </small>
+    }
+  </div>
+
+  <div class="form-group">
+    <label>Parts Cost</label>
+    <input type="number" [(ngModel)]="costs.totalPartsCost" #parts="ngModel" 
+           (input)="calculateTotal()" required min="100">
+    
+    @if (parts.invalid && parts.touched) {
+      <small class="error-msg">
+        @if (parts.errors?.['required']) { Parts cost is required. }
+        @else { Parts cost must be at least 100Rs. }
+      </small>
+    }
+  </div>
+
+  <div class="total-display">
+    Total Cost: <strong>{{ costs.total | currency:'INR' }}</strong>
+  </div>
+
+  <button class="submit-btn" 
+          [disabled]="sType.invalid || labour.invalid || parts.invalid" 
+          (click)="submitCompletion()">
+    Submit Completion
+  </button>
+</div>

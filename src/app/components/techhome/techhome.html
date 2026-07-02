@@ -1,0 +1,72 @@
+<div class="dashboard-stats">
+  <div class="stat-card completed">
+    <h3>Completed</h3>
+    <p class="stat-number">{{cc}}</p>
+  </div>
+
+  <div class="stat-card pending">
+    <h3>In-Progress</h3>
+    <p class="stat-number">{{cip}}</p>
+  </div>
+
+  <div class="stat-card pending">
+    <h3>Pending</h3>
+    <p class="stat-number">{{cpend}}</p>
+  </div>
+</div>
+
+
+<section class="welcome-container">
+  <div class="welcome-card">
+    <h1>Hello There!</h1>
+    <p class="highlight">Welcome back.</p>
+    <p>Services are getting booked faster than usual. Don't miss out on new opportunities—start your service queue now.</p>
+    <button class="cta-button" (click)="ongoService()">Lets Go</button>
+  </div>
+</section>
+
+
+
+<div class="upcoming-tasks">
+<h3>Next 3 Urgent Tasks</h3>
+@if (serviceAssignments.length > 0) {
+<table>
+    <thead>
+        <tr>
+            
+            <th>Service ID</th>
+        
+            <th>Reg ID</th>
+            <th>Service Name</th>
+            <th>Description</th>
+            <th>Schedule Date</th>
+        
+            <th>Status</th>
+            
+    
+    </thead>
+    <tbody>
+        @for (s of serviceAssignments; track s.assignmentId) {
+        <tr>
+            
+            <td>{{s.serviceId}}</td>
+    
+            <td>{{s.regId}}</td>
+            <td>{{s.nameOfService}}</td>
+            <td>{{s.description}}</td>
+            <td>{{s.scheduleDate | date:'yyyy-MM-dd'}}</td>
+    
+            <td><strong>{{s.status}}</strong></td>
+            <td><button (click) = "moveScheduleAssignment()">Start</button></td>
+           
+        </tr>
+        } 
+    </tbody>
+</table>
+} @else {
+    <p style="text-align: center; color: #7f8c8d; margin-top: 50px;">No assignments found or loading data...</p>
+}
+
+</div>
+
+

@@ -1,0 +1,54 @@
+<div class="container">
+ 
+  <div class="page-header">
+    <h1>Vehicle List</h1>
+    <span class="vehicle-count">
+      Total Vehicles: {{ vehiclesData.length }}
+    </span>
+  </div>
+ 
+  <div class="table-card">
+    <table>
+      <thead>
+        <tr>
+          <th>Registration ID</th>
+          <th>Vehicle Type</th>
+          <th>Make</th>
+          <th>Model</th>
+          <th>Year</th>
+          <th>Chassis Number</th>
+          <th>Kilometers</th>
+          <th>Permit End</th>
+          <th>Pollution Check</th>
+          <th>Insurance End</th>
+          <th>FC Renewal</th>
+          <th>Last Service</th>
+          <th>Scheduled Date</th>
+        </tr>
+      </thead>
+ 
+      <tbody>
+        @for (vehicle of vehiclesData; track vehicle.regId) {
+ 
+        <tr>
+          <td style="cursor: pointer; color: blue; text-decoration: underline;"     (click)="navigateToDetails(vehicle.regId)">{{vehicle.regId}}</td>
+          <td>{{vehicle.vType}}</td>
+          <td>{{vehicle.make}}</td>
+          <td>{{vehicle.model}}</td>
+          <td>{{vehicle.manufactureYear}}</td>
+          <td>{{vehicle.chasisNumber}}</td>
+          <td>{{vehicle.kilo}}</td>
+          <td>{{vehicle.permitEndDate}}</td>
+          <td>{{vehicle.pollutionCheckDate}}</td>
+          <td>{{vehicle.insuranceEndDate}}</td>
+          <td>{{vehicle.fcRenewal}}</td>
+          <td>{{vehicle.lastServiceDate}}</td>
+          <td>{{vehicle.scheduledDate}}</td>
+        </tr>
+ 
+        }
+      </tbody>
+    </table>
+  </div>
+ 
+</div>
